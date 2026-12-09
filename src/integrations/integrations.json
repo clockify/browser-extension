@@ -599,6 +599,13 @@
         "script": "taiga.js"
     },
     {
+        "name": "Taskade",
+        "urls": [
+            "*://www.taskade.com/*"
+        ],
+        "script": "taskade.js"
+    },
+    {
         "name": "Teamwave",
         "urls": [
             "*://*.teamwave.com/*"
